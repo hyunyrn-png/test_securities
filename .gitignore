@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local debug artifacts
+page14.png
+page14_thumb.png
+
+# Large source asset kept locally
+시험서_ocr.pdf

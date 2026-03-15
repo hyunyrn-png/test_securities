@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exam PDF Quiz Builder"
+  short_description: "OCR 시험 PDF를 모바일 문제은행 앱으로 변환"
+  default_prompt: "Use $korean-exam-pdf-quiz-pwa to repair OCR text, rebuild the question bank, and update the mobile quiz PWA from an exam PDF."

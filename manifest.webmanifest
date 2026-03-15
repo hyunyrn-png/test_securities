@@ -1,0 +1,19 @@
+{
+  "name": "투자권유자문 Drill",
+  "short_name": "투자자문 Drill",
+  "description": "증권투자권유자문인력 30~32회 문제를 풀고 오답을 반복 학습할 수 있는 모바일 학습 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#65714b",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
